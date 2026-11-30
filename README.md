@@ -19,19 +19,16 @@ I build and ship projects across SaaS, content, and tooling.
 
 - https://sendscore.ai  
   Check a newsletter email before it goes out: SPF, DKIM, DMARC, unsubscribe, links, and what changed since the last issue.
-
-- https://dailytips.dev  
-  A 5-minute daily read on decisions, logic, distribution, and the thinking that turns code into products.
   
-- https://hprfcl.com  
-  Easily create Lightroom and Photoshop ACR presets and LUTs from natural language and reference images.
-
 - https://dailyphototips.com  
   Short, practical, and actionable photography tips delivered to your inbox daily.
 
 - https://thedailypreset.com  
   One Lightroom preset delivered every weekday, built for real photos and real workflows.
 
+- https://hprfcl.com  
+  Easily create Lightroom and Photoshop ACR presets and LUTs from natural language and reference images.
+  
 - https://www.bestaithings.com  
   Best AI things for everything. Discover and compare the most powerful AI tools to enhance your workflow.
 
