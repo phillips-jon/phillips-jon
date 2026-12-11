@@ -5,6 +5,9 @@ I’ve been building on the web for a long time, mostly product work where desig
 ### Projects
 I build and ship projects across SaaS, content, and tooling.
 
+- https://agentcenter.sh  
+  A Mac app for people who run Claude Code, Codex, Grok Build (Cursor), and other coding agents.
+
 - https://activebuilders.dev  
   A private community for people who ship. If you're shipping work (or trying to), come hang out.
   
