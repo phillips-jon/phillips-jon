@@ -24,16 +24,16 @@ I build and ship projects across SaaS, content, and tooling.
   Check a newsletter email before it goes out: SPF, DKIM, DMARC, unsubscribe, links, and what changed since the last issue.
   
 - https://dailyphototips.com  
-  Short, practical, and actionable photography tips delivered to your inbox daily.
+  Short, practical, and actionable photography tips delivered to your inbox every single day.
 
 - https://thedailypreset.com  
   One Lightroom preset delivered every weekday, built for real photos and real workflows.
-
-- https://hprfcl.com  
-  Easily create Lightroom and Photoshop ACR presets and LUTs from natural language and reference images.
-  
-- https://www.bestaithings.com  
+ 
+- https://bestaithings.com  
   Best AI things for everything. Discover and compare the most powerful AI tools to enhance your workflow.
+
+- https://solarpowergenius.com  
+  Solar for the roof you own, the balcony you rent, and the next outage. Straight answers on solar panels, batteries, and backup power.
 
 Previously, I worked on monetization, infrastructure, and developer-facing tools at https://buysellads.com/ for 15 years.
 
